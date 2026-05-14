@@ -11,7 +11,7 @@ The application also supports:
 	•	Conversational chatbot interaction
 	•	Streamlit-based interactive interface
 
-🚀 Features
+ Features
 ✅ Personalized User Experience
 Users can select:
 	•	Type-2 Diabetes Patient
