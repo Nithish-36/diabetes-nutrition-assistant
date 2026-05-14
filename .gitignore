@@ -1,0 +1,4 @@
+.streamlit/secrets.toml
+.DS_Store
+vector_db/
+__pycache__/
